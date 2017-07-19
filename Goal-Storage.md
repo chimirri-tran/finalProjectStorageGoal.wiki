@@ -1,0 +1,1 @@
+Goal Storage is responsible for handling all data related goals' requests. Mainly, this service include persistence and retrieval related tasks. The goal storage layer sits on top of goal database in order to provide data to all other modules in the application. This module can talk to Goal Local Database Service (SQLite DB).
